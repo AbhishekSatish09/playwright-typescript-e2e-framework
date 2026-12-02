@@ -1,5 +1,7 @@
 # 🎭 Playwright + TypeScript E2E Automation Framework
 
+![Playwright Tests](https://github.com)
+
 End-to-end test automation suite built with **Playwright** and **TypeScript**, demonstrating modern QA engineering architecture, custom fixtures, authenticated state reuse, and network interception.
 
 ## 🏗️ Architecture & Key Features
