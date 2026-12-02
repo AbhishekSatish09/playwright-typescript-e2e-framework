@@ -20,5 +20,5 @@ export const test = base.extend<CapstoneFixtures>({
     await use(new CheckoutPage(page));
   },
 });
-
+// base 
 export { expect } from '@playwright/test';
